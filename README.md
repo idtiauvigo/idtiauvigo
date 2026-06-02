@@ -13,7 +13,7 @@ IDTIA es un Grupo de Innovación Docente de la Universidad de Vigo centrado en m
     - [Reseña Faro de Vigo](https://www.farodevigo.es/ourense/2026/04/27/programacion-competicion-estudiantes-ourense-demuestran-129585885.html)
     - [Reseña RRSS](https://www.instagram.com/gdgourense/p/DXHxubejS0U/)
 
-## Conferencia 
+## Conferencias
 
 - "Uso de la IA generativa para el tratamiento de datos masivos en docencia e investigación" [link](https://www.ubu.es/agenda/conferencia-uso-de-la-ia-generativa-para-el-tratamiento-de-datos-masivos-en-docencia-e-investigacion)
 
