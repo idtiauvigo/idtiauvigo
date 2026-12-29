@@ -7,6 +7,5 @@ title: IDTIA
 description: Grupo de Innovación Docente de la Universidad de Vigo
 lang: es-ES
 
-theme: jekyll-theme-cayman
-
+theme: minima
 show_downloads: false
