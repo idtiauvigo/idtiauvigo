@@ -40,8 +40,3 @@ IDTIA es un Grupo de Innovación Docente de la Universidad de Vigo centrado en m
   A. Suárez-García, D. Silva Muñiz, E. Riveiro Fernández y U. Pérez García.
   INTED2026, Valencia.
   [DOI](https://doi.org/10.21125/inted.2026.0299)
-
-## Contacto
-
-- email: idtia@esei.uvigo.es  
-- instagram: https://www.instagram.com/idtiauvigo/
