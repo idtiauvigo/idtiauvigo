@@ -4,7 +4,7 @@ plugins:
   - jekyll-remote-theme
 
 title: IDTIA
-description: Grupo de Innovación Docente de la Universidad de Vigo
+description: Innovación Docente en Tecnología e Inteligencia Artificial
 lang: es-ES
 
 theme: jekyll-theme-cayman
